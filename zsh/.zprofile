@@ -8,6 +8,10 @@ export PARINIT='rTbgqR B=.,?_A_a Q=_s>|'
 export EDITOR=vim
 export RIPGREP_CONFIG_PATH=~/.config/ripgrep/rc
 
+if [[ -x /usr/lib/ssh-keychain.dylib ]]; then
+  export SSH_SK_PROVIDER=/usr/lib/ssh-keychain.dylib
+fi
+
 [[ -e ~/.bun ]] && export BUN_INSTALL=~/.bun
 [[ -e ~/.gem ]] && export GEM_HOME=~/.gem
 for d in ~{,/src}/cosmo; do
