@@ -53,6 +53,7 @@
             lua-language-server
             lua5_1
             luarocks
+            mkcert
             mosh
             mtr
             neovim
